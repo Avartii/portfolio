@@ -116,7 +116,10 @@ Type 'open <project_id>' to launch (e.g., 'open resolvex')`;
       case 'exp':
       case 'experience':
         response = `💼 Professional Experience:
-• Polycab India Ltd. — Graduate Engineer Trainee (Jul 2025 — Present)
+• CodeAlpha — Data Analyst Intern (Nov 2026 — Present)
+  - Web scraping, exploratory analysis and data visualization projects.
+
+• Polycab India Ltd. — Graduate Engineer Trainee (Jul 2025 — Oct 2026)
   - Developing and maintaining high-availability web applications.
   - Active troubleshooting, functional enhancements, and system monitoring.
 

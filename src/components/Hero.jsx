@@ -20,7 +20,7 @@ export const Hero = ({ profile, onOpenTerminal }) => {
 
   const titles = [
     "Full-Stack Web Developer",
-    "Graduate Engineer Trainee @ Polycab",
+    "Data Analyst Intern @ CodeAlpha",
     "Wikimedia Open-Source Contributor",
     "FlutterFlow Dev Group Tech Lead",
     "Google Cloud Arcade Facilitator"
@@ -162,7 +162,7 @@ export const Hero = ({ profile, onOpenTerminal }) => {
               <div className="spec-card-code">
                 <div><span className="syntax-kw">interface</span> <span className="syntax-type">DeveloperProfile</span> {'{'}</div>
                 <div className="code-indent"><span className="syntax-prop">name</span>: <span className="syntax-val">"{profile.name}"</span>;</div>
-                <div className="code-indent"><span className="syntax-prop">currentOrg</span>: <span className="syntax-val">"Polycab India Ltd."</span>;</div>
+                <div className="code-indent"><span className="syntax-prop">currentOrg</span>: <span className="syntax-val">"CodeAlpha"</span>;</div>
                 <div className="code-indent"><span className="syntax-prop">openSource</span>: <span className="syntax-val">"Wikimedia Contributor"</span>;</div>
                 <div className="code-indent"><span className="syntax-prop">community</span>: <span className="syntax-val">"FlutterFlow Tech Lead"</span>;</div>
                 <div>{'}'}</div>
