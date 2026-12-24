@@ -3,12 +3,12 @@ export const portfolioData = {
     name: "Avarti Rastogi",
     handle: "@Avartii",
     title: "Full-Stack Developer · Open-Source Contributor · Community Organizer",
-    currentRole: "Graduate Engineer Trainee at Polycab India Ltd.",
+    currentRole: "Data Analyst Intern at CodeAlpha",
     status: "Open to Full-Stack & SDE Roles",
     statusAvailable: false,
     email: "av.rastogi0203@gmail.com",
     location: "Prayagraj, Uttar Pradesh, India",
-    bio: "Computer Science graduate and full-stack software engineer with a track record of building production web applications, open-source Wikimedia tooling, and civic tech solutions. Graduate Engineer Trainee at Polycab India Ltd. and Technical Lead for FlutterFlow Developer Group Prayagraj (300+ developers). Recognized at Meta and Google offices for engineering mentorship and nationwide developer contributions.",
+    bio: "Computer Science graduate and full-stack software engineer with a track record of building production web applications, open-source Wikimedia tooling, and civic tech solutions. Data Analyst Intern at CodeAlpha, former Graduate Engineer Trainee at Polycab India Ltd. and Technical Lead for FlutterFlow Developer Group Prayagraj (300+ developers). Recognized at Meta and Google offices for engineering mentorship and nationwide developer contributions.",
     terminalGreeting: "const engineer = new FullStackDeveloper({ name: 'Avarti Rastogi', passion: 'Building & Community' });",
     links: {
       github: "https://github.com/Avartii",
@@ -197,13 +197,28 @@ export const portfolioData = {
 
   experience: [
     {
+      id: "codealpha",
+      role: "Data Analyst Intern",
+      company: "CodeAlpha",
+      type: "Internship",
+      period: "Nov 2026 — Present",
+      location: "India",
+      status: "Current Role",
+      highlights: [
+        "Scraped and cleaned a 1,000-book dataset with Python, BeautifulSoup and pandas, with pytest coverage.",
+        "Explored 119,390 hotel bookings with Python, SQL, SciPy and Power BI to study cancellations and prices.",
+        "Turned about 10,000 retail orders into 11 charts and a live Tableau dashboard."
+      ],
+      tags: ["Python", "SQL", "Power BI", "Tableau", "EDA"]
+    },
+    {
       id: "polycab",
       role: "Graduate Engineer Trainee",
       company: "Polycab India Ltd.",
       type: "Full-Time · On-site",
-      period: "Jul 2025 — Present",
+      period: "Jul 2025 — Oct 2026",
       location: "India",
-      status: "Current Role",
+      status: "Completed",
       highlights: [
         "Contributed to the development, enhancement, and maintenance of high-availability enterprise web applications.",
         "Supported active website updates, structured issue identification, diagnostic troubleshooting, and user-facing functional improvements.",
